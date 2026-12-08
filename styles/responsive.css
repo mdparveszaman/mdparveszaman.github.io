@@ -280,8 +280,8 @@
         padding: 36px 0 40px;
     }
     .hero__person_image {
-        --glitch-max-width: 190px;
-        --glitch-height: 260px;
+        --glitch-max-width: 220px;
+        --glitch-height: 300px;
     }
     .main__content.glitch__image > .container > .row > div:first-child {
         margin-bottom: 0;
