@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mdparveszaman.github.io/portfolio/sitemap.xml
+Sitemap: https://mdparveszaman.github.io/sitemap.xml
