@@ -42,6 +42,22 @@
 @import url('split.css');
 @import url('glitch.css');
 
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 300 700;
+	font-display: swap;
+	src: url('../fonts/montserrat-latin-variable.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Oswald';
+	font-style: normal;
+	font-weight: 200 600;
+	font-display: swap;
+	src: url('../fonts/oswald-latin-variable.woff2') format('woff2');
+}
+
 /* ==========================================================================
     02. DEFAULT CSS
 ========================================================================== */
