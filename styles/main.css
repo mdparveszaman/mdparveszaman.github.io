@@ -81,8 +81,8 @@ body {
 body {
 	color: #000;
 	font-family: 'Montserrat', sans-serif;
-	font-size: 15px;
-	line-height: 170%;
+	font-size: 16px;
+	line-height: 1.65;
 	position: relative;
 }
 
@@ -1618,7 +1618,7 @@ button.mfp-close:hover {
 .work__details_text p {
 	font-size: 16px;
 	font-weight: 500;
-	line-height: 1.9;
+	line-height: 1.75;
 }
 
 .work__details_info_cards .card__item {
@@ -1765,9 +1765,9 @@ button.mfp-close:hover {
 
 .journal__details_header .journal__title {
 	font-family: 'Montserrat', sans-serif;
-	font-size: 28px;
+	font-size: clamp(2rem, 4vw, 2.5rem);
 	font-weight: 600;
-	line-height: 1.35;
+	line-height: 1.2;
 }
 
 .journal__details .journal__post_date {
@@ -1794,7 +1794,7 @@ button.mfp-close:hover {
 .journal__normal_text {
 	font-weight: 500;
 	font-size: 16px;
-	line-height: 2;
+	line-height: 1.75;
 }
 
 .journal__blocked_text {
@@ -1803,7 +1803,7 @@ button.mfp-close:hover {
 	padding-left: 30px;
 	font-weight: 500;
 	font-size: 16px;
-	line-height: 2;
+	line-height: 1.75;
 	position: relative;
 	border-left: 1px solid #aaa;
 }
@@ -1844,8 +1844,8 @@ button.mfp-close:hover {
 }
 
 .about__approach p {
-	font-size: 15px;
-	line-height: 1.8;
+	font-size: 16px;
+	line-height: 1.75;
 }
 
 .about__skills_layout {
@@ -2390,7 +2390,7 @@ textarea:focus-visible,
 .form__status { min-height: 24px; margin: 14px 0 0; font-size: 14px; }
 .form__status_error { color: #c0392b; }
 
-.project__desc { font-size: 14px; line-height: 1.7; margin: 8px 0 12px; }
+.project__desc { font-size: 15px; line-height: 1.7; margin: 8px 0 12px; }
 .project__tags { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 6px; }
 .project__tags li {
 	font-size: 11px; letter-spacing: .04em; text-transform: uppercase;

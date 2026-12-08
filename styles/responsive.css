@@ -210,11 +210,11 @@
         font-weight: 500;
     }
     .journal__normal_text {
-        font-size: 15px;
+        font-size: 16px;
     }
     .journal__blocked_text {
         padding: 18px 20px;
-        font-size: 15px;
+        font-size: 16px;
     }
     .img_w_text img {
         margin-bottom: 30px;
