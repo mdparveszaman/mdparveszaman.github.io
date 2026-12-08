@@ -266,8 +266,43 @@
 
 /* Small devices (mobile, 575px and down) */
 @media (max-width: 575px) {
+    .main__content.glitch__image {
+        height: auto !important;
+        min-height: calc(100vh - 130px);
+        margin-top: 130px;
+    }
+    .main__content.glitch__image > .container,
+    .main__content.glitch__image > .container > .row {
+        height: auto !important;
+    }
+    .main__content.glitch__image > .container > .row {
+        align-items: flex-start !important;
+        padding: 16px 0 40px;
+    }
+    .hero__person_image {
+        --glitch-max-width: 190px;
+        --glitch-height: 260px;
+    }
+    .main__content.glitch__image > .container > .row > div:first-child {
+        margin-bottom: 0;
+    }
+    .hero__wrapper {
+        margin: 24px 0 40px;
+    }
     .title__person {
-        font-size: 50px;
+        font-size: 42px;
+        line-height: 1.1;
+        margin-bottom: 12px;
+    }
+    .title__person_info {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+    .wrapper {
+        padding: 80px 0;
+    }
+    .section__header {
+        margin-bottom: 40px;
     }
     .expertise__items .divider {
         display: none;
@@ -287,11 +322,12 @@
     }
     .page__hero_title i {
         line-height: 1.2;
-        font-size: 38px;
+        font-size: 36px;
         margin-bottom: 10px;
     }
     .page__hero_title {
         font-size: 25px;
+        margin-top: 80px;
     }
     .about__intro {
         padding: 22px 20px;
@@ -300,7 +336,8 @@
         font-size: 23px;
     }
     .about__intro p {
-        font-size: 15px;
+        font-size: 16px;
+        line-height: 1.65;
     }
     .experience__row,
     .awards__row {
@@ -370,7 +407,7 @@
         margin-bottom: 30px;
     }
     .wrapper.works__wrapper {
-        padding: 80px 0;
+        padding: 64px 0;
     }
 }
 
